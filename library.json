@@ -1,0 +1,8 @@
+{
+  "name": "meshtastic-plugins",
+  "version": "0.0.1",
+  "description": "Build-time plugin generation for Meshtastic firmware",
+  "build": {
+    "extraScript": "extra_script.py"
+  }
+}
